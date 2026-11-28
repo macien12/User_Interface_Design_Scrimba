@@ -2,64 +2,67 @@ html, body {
     margin: 0;
     padding: 0;
 }
-
 body {
-    height: 100vh;
+    background: #212527;
+    color: #9FB2B9;
+}
+
+.container {
     display: grid;
-    grid-template-columns: repeat(3, auto);
-    place-items: center;
-    background: lightblue;
-    grid-gap: 2em;
-}
-
-.card {
-    background: white;
-}
-span {
-    height: 100px;
-    display: block;
     width: 100%;
-    background: #71A6B8;
+    margin: 2em auto 0;
 }
-
-p.date {
-    text-align: center;
-    font-size: .7em;
-    text-transform: uppercase;
+.card {
+    background: #337590;
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    align-items: center;
+    border-radius: 1em;
+    margin-bottom: 2em;
 }
-h3 {
+p, h3 {
     margin: 0;
 }
-p.desc {
-    font-size: .9em;
+h3 {
+    margin-left: 1em;
+    margin-top: .5em
+}
+span {
+    width: 5em;
+    height: 5em;
+    background: #75A2B8;
+    border-radius: 50%;
 }
 
 /* 
-   Use the following properties
-   to fix the alignment and white
-   space issues on the rulesets
-   below this comment.
+
+   Your fixes below:
    
-   margin, padding, text-align
+   My solution included using the following properties:  
+   width, background, padding, margin,
+   text-transform, font-size, letter-spacing & color
    
 */
 
-body {
-    padding: 2em;
+.container {
+    width: 90%;
 }
-.content {
-    padding: 1em;
+
+.card {
+    background: #2C3031;
+    padding: 1.5em;
 }
 
 p.date {
-    text-align: left;
-    margin: 0;
+    text-transform: uppercase;
+    font-size: .75em;
+    letter-spacing: .1em;
+    color: #7A8587;
+    margin-bottom: .4em;
 }
 
 h3 {
-
-}
-
-p.desc {
-    margin-bottom: 0;
+    margin: 0 0 .3em;
+    color: #B6EAFF;
+    font-size: 1.8em;
 }
