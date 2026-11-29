@@ -1,14 +1,17 @@
 {
-  "name": "Scrim-s017oe9",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0pm/s0pfu9g53a/head",
+  "name": "Scrim-s017k36",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0po",
   "scripts": {
-    "start": "vite",
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "watch": "webpack -w",
+    "build": "webpack"
   },
   "dependencies": {
-    "vite": "latest"
+    "webpack": "^2.0"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "babel-core": "^6.0",
+    "babel-loader": "^7.0",
+    "babel-preset-env": "*",
+    "babel-preset-react": "*"
+  }
 }
