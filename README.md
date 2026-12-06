@@ -1,20 +1,22 @@
-# Getting Started
-Install the dependencies and run the project in watch mode
-```
+# User Interface Design with Scrimba
+
+I worked through a series of UI design exercises in HTML and CSS. The current version is a responsive dashboard with a slide-out menu on smaller screens and an always-visible sidebar on desktop.
+
+## What I learned
+
+- **White space and alignment.** I used padding and margins to group related content, give navigation links more room, and line up dashboard sections.
+- **Color and contrast.** I used a limited palette in the contact form and changed the field border on focus. On the Stop, Drop & Roll landing page, I darkened the background image to make the headline easier to read.
+- **Typography, scale, and visual hierarchy.** I used font size, weight, and line height to distinguish headings from supporting text in the client meeting layout. On the dashboard, I made the figures stand out from their labels.
+- **Responsive layouts.** I practiced arranging article cards and dashboard content with Flexbox, using media queries to adjust the layout as the viewport widens, and using CSS Grid to place the dashboard sidebar, header, and main content on desktop.
+- **Navigation states.** I used JavaScript click handlers to toggle a CSS class and CSS transitions to slide the menu in and out.
+
+## Run locally
+
+```sh
 npm install
-npm run build # or watch to rebuild on change
-open index.html
+npm run build
 ```
-Note that using Webpack is obselete and this archive has been provided
-for compatibility reasons. Prefer using Vite, check it at https://vitejs.dev
-## About Scrimba
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+Open `index.html` in your browser. Use `npm run watch` to rebuild the JavaScript when it changes.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
-
-Happy Coding!
+[Scrimba dashboard exercise](https://scrimba.com/fullstack-path-c0fullstack/~0pu)
